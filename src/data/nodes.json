@@ -1,0 +1,1500 @@
+{
+  "nodes": [
+    {
+      "id": "self",
+      "type": "self",
+      "label": "Você",
+      "sublabel": "centro",
+      "note": "Ponto de partida de tudo.",
+      "x": 0,
+      "y": 0,
+      "parentId": null,
+      "childIds": ["china", "trabalho", "idiomas", "faculdade", "sidep", "saude", "piano"],
+      "collapsed": false
+    },
+
+    {
+      "id": "china",
+      "type": "rect",
+      "label": "China",
+      "sublabel": "objetivo principal",
+      "note": "Ir para a China — estudar, morar ou viajar. Tudo depende de renda + idioma + visto.",
+      "x": 340,
+      "y": -200,
+      "parentId": "self",
+      "childIds": ["china_estudo", "china_viagem", "china_moradia"],
+      "collapsed": false
+    },
+    {
+      "id": "china_estudo",
+      "type": "rect",
+      "label": "Estudar na China",
+      "sublabel": "pós-graduação",
+      "note": "Candidatura a universidade chinesa. Exige HSK4 ou inglês B2 dependendo do curso.",
+      "x": 560,
+      "y": -340,
+      "parentId": "china",
+      "childIds": ["china_estudo_hsk", "china_estudo_ingles", "china_estudo_carta", "china_estudo_bolsa"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "china_estudo_hsk",
+      "type": "goal",
+      "label": "HSK 4 aprovado",
+      "sublabel": "via chinês",
+      "note": "Rota 1: cursar em chinês. Exige HSK4 mínimo.",
+      "x": 760,
+      "y": -440,
+      "parentId": "china_estudo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "china_estudo_ingles",
+      "type": "goal",
+      "label": "Inglês B2",
+      "sublabel": "via inglês",
+      "note": "Rota 2: cursar em inglês. Algumas universidades aceitam IELTS/TOEFL.",
+      "x": 820,
+      "y": -360,
+      "parentId": "china_estudo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "china_estudo_carta",
+      "type": "task",
+      "label": "Carta de aceitação",
+      "sublabel": "universidade chinesa",
+      "note": "Pesquisar universidades, enviar aplicação, obter carta.",
+      "x": 820,
+      "y": -280,
+      "parentId": "china_estudo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "carta1", "text": "Pesquisar universidades (Fudan, Tongji, BNU...)", "done": false },
+        { "id": "carta2", "text": "Entender requisitos de cada uma", "done": false },
+        { "id": "carta3", "text": "Preparar dossiê (histórico, carta motivação, CV)", "done": false },
+        { "id": "carta4", "text": "Enviar aplicação", "done": false },
+        { "id": "carta5", "text": "Obter carta de aceitação", "done": false }
+      ]
+    },
+    {
+      "id": "china_estudo_bolsa",
+      "type": "possibility",
+      "label": "Bolsa CSC",
+      "sublabel": "governo chinês",
+      "note": "Chinese Government Scholarship (CSC) — cobre mensalidade e moradia. Vale pesquisar.",
+      "x": 760,
+      "y": -200,
+      "parentId": "china_estudo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "bolsa1", "text": "Pesquisar CSC Scholarship", "done": false },
+        { "id": "bolsa2", "text": "Ver prazos de inscrição", "done": false },
+        { "id": "bolsa3", "text": "Verificar parceria FATEC/Mackenzie", "done": false }
+      ]
+    },
+    {
+      "id": "china_viagem",
+      "type": "rect",
+      "label": "Viagem / Turismo",
+      "sublabel": "gratuita ou via salário",
+      "note": "Só faz sentido se o trabalho for remoto (pagar a viagem) ou se for gratuita via programa.",
+      "x": 600,
+      "y": -160,
+      "parentId": "china",
+      "childIds": ["china_viagem_programa", "china_viagem_remoto"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "china_viagem_programa",
+      "type": "possibility",
+      "label": "Programa de intercâmbio",
+      "sublabel": "gratuito",
+      "note": "Programas que levam jovens à China sem custo — Confúcio, HSK Youth, etc.",
+      "x": 780,
+      "y": -120,
+      "parentId": "china_viagem",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "prog1", "text": "Pesquisar Instituto Confúcio no Brasil", "done": false },
+        { "id": "prog2", "text": "Pesquisar programas de jovens HSK", "done": false },
+        { "id": "prog3", "text": "Verificar programas via universidade", "done": false }
+      ]
+    },
+    {
+      "id": "china_viagem_remoto",
+      "type": "goal",
+      "label": "Trabalho remoto",
+      "sublabel": "condição para viajar",
+      "note": "Se a vaga for remota, dá para trabalhar de qualquer lugar — inclusive da China.",
+      "x": 780,
+      "y": -40,
+      "parentId": "china_viagem",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "china_moradia",
+      "type": "possibility",
+      "label": "Morar na China",
+      "sublabel": "longo prazo",
+      "note": "Cenário ideal de longo prazo. Depende de visto de trabalho ou visto estudantil.",
+      "x": 560,
+      "y": -60,
+      "parentId": "china",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "mor1", "text": "Entender tipos de visto (X1, Z, M)", "done": false },
+        { "id": "mor2", "text": "Pesquisar custo de vida por cidade", "done": false },
+        { "id": "mor3", "text": "Mapear cidades (Xangai, Pequim, Chengdu...)", "done": false }
+      ]
+    },
+
+    {
+      "id": "idiomas",
+      "type": "rect",
+      "label": "Idiomas",
+      "sublabel": "chinês + inglês",
+      "note": "Dois caminhos que se alimentam. Ambos abrem portas para a China.",
+      "x": 320,
+      "y": 180,
+      "parentId": "self",
+      "childIds": ["hsk", "ingles"],
+      "collapsed": false
+    },
+
+    {
+      "id": "hsk",
+      "type": "rect",
+      "label": "HSK 4",
+      "sublabel": "meta final",
+      "note": "Progressão sequencial: HSK1 → HSK2 → HSK3 → HSK4. Cada nível tem suas disciplinas.",
+      "x": 520,
+      "y": 280,
+      "parentId": "idiomas",
+      "childIds": ["hsk1", "hsk2", "hsk3", "hsk4"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "hsk1",
+      "type": "rect",
+      "label": "HSK 1",
+      "sublabel": "150 palavras",
+      "note": "Base absoluta. Foco em tons, pinyin e ideogramas básicos.",
+      "x": 680,
+      "y": 180,
+      "parentId": "hsk",
+      "childIds": ["hsk1_pinyin", "hsk1_ideogramas", "hsk1_tons", "hsk1_oral", "hsk1_prova"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "hsk1_pinyin",
+      "type": "checklist",
+      "label": "Pinyin",
+      "sublabel": "romanização",
+      "x": 880,
+      "y": 60,
+      "parentId": "hsk1",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "p11", "text": "Consoantes iniciais (b p m f d t n l g k h...)", "done": false },
+        { "id": "p12", "text": "Vogais simples (a o e i u ü)", "done": false },
+        { "id": "p13", "text": "Vogais compostas (ai ei ao ou ia ie ua uo...)", "done": false },
+        { "id": "p14", "text": "Finais nasais (an en ang eng ong...)", "done": false },
+        { "id": "p15", "text": "Exercício: escrever pinyin de 50 sílabas aleatórias", "done": false }
+      ]
+    },
+    {
+      "id": "hsk1_tons",
+      "type": "checklist",
+      "label": "Tons",
+      "sublabel": "4 tons + neutro",
+      "x": 880,
+      "y": 140,
+      "parentId": "hsk1",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "t11", "text": "Entender os 4 tons + tom neutro teoricamente", "done": false },
+        { "id": "t12", "text": "Distinguir mā má mǎ mà por áudio", "done": false },
+        { "id": "t13", "text": "Produzir os 4 tons gravando a própria voz", "done": false },
+        { "id": "t14", "text": "Treinar 10 pares mínimos (ex: mǎi × mài)", "done": false },
+        { "id": "t15", "text": "Passar nos exercícios de tom do HelloChinese", "done": false }
+      ]
+    },
+    {
+      "id": "hsk1_ideogramas",
+      "type": "checklist",
+      "label": "Ideogramas",
+      "sublabel": "150 caracteres",
+      "x": 880,
+      "y": 220,
+      "parentId": "hsk1",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "i11", "text": "Pronomes: 我你他她它我们你们他们", "done": false },
+        { "id": "i12", "text": "Números: 一二三四五六七八九十百", "done": false },
+        { "id": "i13", "text": "Tempo: 年月日今明昨天上下午", "done": false },
+        { "id": "i14", "text": "Família: 爸妈哥姐弟妹儿子女儿", "done": false },
+        { "id": "i15", "text": "Verbos básicos: 是有去来说看吃喝", "done": false },
+        { "id": "i16", "text": "Flash cards Anki — 150 chars feitos", "done": false }
+      ]
+    },
+    {
+      "id": "hsk1_oral",
+      "type": "checklist",
+      "label": "Compreensão oral",
+      "sublabel": "escutar + falar",
+      "x": 880,
+      "y": 300,
+      "parentId": "hsk1",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "o11", "text": "Ouvir áudios HSK1 oficiais (HSK Standard Course)", "done": false },
+        { "id": "o12", "text": "Responder perguntas de compreensão auditiva", "done": false },
+        { "id": "o13", "text": "Repetir diálogos em voz alta (shadowing)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk1_prova",
+      "type": "task",
+      "label": "Simulado HSK 1",
+      "sublabel": "acertar 60%+",
+      "x": 880,
+      "y": 380,
+      "parentId": "hsk1",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "pr11", "text": "Fazer simulado oficial online", "done": false },
+        { "id": "pr12", "text": "Revisar erros", "done": false },
+        { "id": "pr13", "text": "Refazer simulado até 60%+", "done": false }
+      ]
+    },
+
+    {
+      "id": "hsk2",
+      "type": "rect",
+      "label": "HSK 2",
+      "sublabel": "300 palavras",
+      "note": "Expandir vocabulário. Introduzir frases simples e leitura básica.",
+      "x": 680,
+      "y": 300,
+      "parentId": "hsk",
+      "childIds": ["hsk2_vocab", "hsk2_gramatica", "hsk2_leitura", "hsk2_oral", "hsk2_prova"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "hsk2_vocab",
+      "type": "checklist",
+      "label": "Vocabulário",
+      "sublabel": "300 palavras",
+      "x": 880,
+      "y": 460,
+      "parentId": "hsk2",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "v21", "text": "Revisar 150 do HSK1 (consolidar)", "done": false },
+        { "id": "v22", "text": "Aprender 150 novas palavras HSK2", "done": false },
+        { "id": "v23", "text": "Anki — deck HSK2 completo", "done": false },
+        { "id": "v24", "text": "Revisar com spaced repetition diário", "done": false }
+      ]
+    },
+    {
+      "id": "hsk2_gramatica",
+      "type": "checklist",
+      "label": "Gramática",
+      "sublabel": "estruturas básicas",
+      "x": 880,
+      "y": 540,
+      "parentId": "hsk2",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "g21", "text": "Estrutura SVO básica (我吃饭)", "done": false },
+        { "id": "g22", "text": "Negação com 不 e 没", "done": false },
+        { "id": "g23", "text": "Perguntas com 吗 e 呢", "done": false },
+        { "id": "g24", "text": "Advérbios de tempo (已经 还 就)", "done": false },
+        { "id": "g25", "text": "Medidores básicos (个 本 张...)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk2_leitura",
+      "type": "checklist",
+      "label": "Leitura",
+      "sublabel": "textos simples",
+      "x": 880,
+      "y": 620,
+      "parentId": "hsk2",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "l21", "text": "Ler diálogos do HSK Standard Course 2", "done": false },
+        { "id": "l21b", "text": "Ler 5 textos curtos sem dicionário", "done": false }
+      ]
+    },
+    {
+      "id": "hsk2_oral",
+      "type": "checklist",
+      "label": "Oral",
+      "sublabel": "escutar + falar",
+      "x": 880,
+      "y": 700,
+      "parentId": "hsk2",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "o21", "text": "Ouvir áudios HSK2 oficiais", "done": false },
+        { "id": "o22", "text": "Shadowing de diálogos cotidianos", "done": false },
+        { "id": "o23", "text": "Apresentar-se e falar sobre rotina em chinês", "done": false }
+      ]
+    },
+    {
+      "id": "hsk2_prova",
+      "type": "task",
+      "label": "Simulado HSK 2",
+      "sublabel": "acertar 60%+",
+      "x": 880,
+      "y": 780,
+      "parentId": "hsk2",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "pr21", "text": "Fazer simulado oficial online", "done": false },
+        { "id": "pr22", "text": "Revisar erros", "done": false },
+        { "id": "pr23", "text": "Refazer até 60%+", "done": false }
+      ]
+    },
+
+    {
+      "id": "hsk3",
+      "type": "rect",
+      "label": "HSK 3",
+      "sublabel": "600 palavras",
+      "note": "Nível intermediário. Conversas do dia a dia, textos mais longos.",
+      "x": 680,
+      "y": 420,
+      "parentId": "hsk",
+      "childIds": ["hsk3_vocab", "hsk3_gramatica", "hsk3_escrita", "hsk3_oral", "hsk3_prova"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "hsk3_vocab",
+      "type": "checklist",
+      "label": "Vocabulário",
+      "sublabel": "600 palavras",
+      "x": 880,
+      "y": 860,
+      "parentId": "hsk3",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "v31", "text": "Consolidar 300 do HSK2", "done": false },
+        { "id": "v32", "text": "Aprender 300 novas palavras HSK3", "done": false },
+        { "id": "v33", "text": "Anki — deck HSK3 completo", "done": false }
+      ]
+    },
+    {
+      "id": "hsk3_gramatica",
+      "type": "checklist",
+      "label": "Gramática",
+      "sublabel": "intermediária",
+      "x": 880,
+      "y": 940,
+      "parentId": "hsk3",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "g31", "text": "Complementos de resultado (做完 吃饱...)", "done": false },
+        { "id": "g32", "text": "Estruturas comparativas (比 没有 一样)", "done": false },
+        { "id": "g33", "text": "Partícula 把 e 被", "done": false },
+        { "id": "g34", "text": "Orações condicionais (如果...就)", "done": false },
+        { "id": "g35", "text": "Aspecto verbal (了 过 着)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk3_escrita",
+      "type": "checklist",
+      "label": "Escrita",
+      "sublabel": "produção textual",
+      "x": 880,
+      "y": 1020,
+      "parentId": "hsk3",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "e31", "text": "Escrever 5 parágrafos sobre temas cotidianos", "done": false },
+        { "id": "e32", "text": "Praticar ordem dos traços (笔顺)", "done": false },
+        { "id": "e33", "text": "Escrever 50 caracteres à mão sem consulta", "done": false }
+      ]
+    },
+    {
+      "id": "hsk3_oral",
+      "type": "checklist",
+      "label": "Oral",
+      "sublabel": "fluência básica",
+      "x": 880,
+      "y": 1100,
+      "parentId": "hsk3",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "o31", "text": "Sessão de conversa (iTalki ou HelloTalk)", "done": false },
+        { "id": "o32", "text": "Shadowing de podcasts HSK3", "done": false },
+        { "id": "o33", "text": "Descrever imagens em chinês (exame oral)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk3_prova",
+      "type": "task",
+      "label": "Simulado HSK 3",
+      "sublabel": "acertar 60%+",
+      "x": 880,
+      "y": 1180,
+      "parentId": "hsk3",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "pr31", "text": "Fazer simulado oficial online", "done": false },
+        { "id": "pr32", "text": "Revisar erros por categoria", "done": false },
+        { "id": "pr33", "text": "Refazer até 60%+", "done": false }
+      ]
+    },
+
+    {
+      "id": "hsk4",
+      "type": "rect",
+      "label": "HSK 4",
+      "sublabel": "1200 palavras — meta",
+      "note": "Nível exigido para pós-graduação em universidades chinesas.",
+      "x": 680,
+      "y": 540,
+      "parentId": "hsk",
+      "childIds": ["hsk4_vocab", "hsk4_gramatica", "hsk4_escrita", "hsk4_oral", "hsk4_prova"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "hsk4_vocab",
+      "type": "checklist",
+      "label": "Vocabulário",
+      "sublabel": "1200 palavras",
+      "x": 880,
+      "y": 1260,
+      "parentId": "hsk4",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "v41", "text": "Consolidar 600 do HSK3", "done": false },
+        { "id": "v42", "text": "Aprender 600 novas palavras HSK4", "done": false },
+        { "id": "v43", "text": "Anki — deck HSK4 completo", "done": false },
+        { "id": "v44", "text": "Ler artigos simples em chinês (notícias fáceis)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk4_gramatica",
+      "type": "checklist",
+      "label": "Gramática",
+      "sublabel": "avançada",
+      "x": 880,
+      "y": 1340,
+      "parentId": "hsk4",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "g41", "text": "Estruturas de ênfase (是...的)", "done": false },
+        { "id": "g42", "text": "Complementos de potencial (做得完 做不完)", "done": false },
+        { "id": "g43", "text": "Orações de causa/efeito (因为...所以, 既然...就)", "done": false },
+        { "id": "g44", "text": "Conectivos avançados (虽然 尽管 即使)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk4_escrita",
+      "type": "checklist",
+      "label": "Escrita",
+      "sublabel": "redação",
+      "x": 880,
+      "y": 1420,
+      "parentId": "hsk4",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "e41", "text": "Escrever redações de 100+ caracteres", "done": false },
+        { "id": "e42", "text": "Treinar escrita guiada (preencher lacunas)", "done": false },
+        { "id": "e43", "text": "Reordenar frases embaralhadas (padrão HSK4)", "done": false }
+      ]
+    },
+    {
+      "id": "hsk4_oral",
+      "type": "checklist",
+      "label": "Oral",
+      "sublabel": "compreensão avançada",
+      "x": 880,
+      "y": 1500,
+      "parentId": "hsk4",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "o41", "text": "Ouvir diálogos longos e responder perguntas", "done": false },
+        { "id": "o42", "text": "Assistir conteúdo chinês com legendas em chinês", "done": false },
+        { "id": "o43", "text": "Conversa de 10min sem parar em iTalki", "done": false }
+      ]
+    },
+    {
+      "id": "hsk4_prova",
+      "type": "task",
+      "label": "Prova oficial HSK 4",
+      "sublabel": "inscrever e fazer",
+      "x": 880,
+      "y": 1580,
+      "parentId": "hsk4",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "pr41", "text": "Fazer 3 simulados completos", "done": false },
+        { "id": "pr42", "text": "Inscrever na prova oficial (Confúcio SP)", "done": false },
+        { "id": "pr43", "text": "Realizar a prova", "done": false }
+      ]
+    },
+
+    {
+      "id": "ingles",
+      "type": "rect",
+      "label": "Inglês B2",
+      "sublabel": "IELTS / TOEFL",
+      "note": "Abre vagas internacionais e universidades chinesas com cursos em inglês.",
+      "x": 520,
+      "y": 160,
+      "parentId": "idiomas",
+      "childIds": ["ing_vocab", "ing_listening", "ing_writing", "ing_speaking", "ing_prova"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "ing_vocab",
+      "type": "checklist",
+      "label": "Vocabulário",
+      "sublabel": "B2 wordlist",
+      "x": 700,
+      "y": 60,
+      "parentId": "ingles",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "iv1", "text": "Anki — deck vocabulário B2 (3000 palavras)", "done": false },
+        { "id": "iv2", "text": "Ler 1 artigo em inglês por semana (BBC, The Guardian)", "done": false },
+        { "id": "iv3", "text": "Anotar palavras desconhecidas em leitura", "done": false }
+      ]
+    },
+    {
+      "id": "ing_listening",
+      "type": "checklist",
+      "label": "Listening",
+      "sublabel": "compreensão oral",
+      "x": 700,
+      "y": 140,
+      "parentId": "ingles",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "il1", "text": "Podcast diário (30min) — TED, BBC Learning English", "done": false },
+        { "id": "il2", "text": "Séries/filmes sem legenda em português", "done": false },
+        { "id": "il3", "text": "Simulados de listening IELTS/TOEFL", "done": false }
+      ]
+    },
+    {
+      "id": "ing_writing",
+      "type": "checklist",
+      "label": "Writing",
+      "sublabel": "escrita formal",
+      "x": 700,
+      "y": 220,
+      "parentId": "ingles",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "iw1", "text": "Escrever 1 parágrafo por semana (argumentativo)", "done": false },
+        { "id": "iw2", "text": "Treinar essays estilo IELTS Task 2", "done": false },
+        { "id": "iw3", "text": "Usar Grammarly para feedback", "done": false }
+      ]
+    },
+    {
+      "id": "ing_speaking",
+      "type": "checklist",
+      "label": "Speaking",
+      "sublabel": "fluência oral",
+      "x": 700,
+      "y": 300,
+      "parentId": "ingles",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "is1", "text": "Sessão semanal iTalki (professor nativo)", "done": false },
+        { "id": "is2", "text": "Shadowing de podcasts nativos", "done": false },
+        { "id": "is3", "text": "Monólogo de 2min sobre tema aleatório", "done": false }
+      ]
+    },
+    {
+      "id": "ing_prova",
+      "type": "task",
+      "label": "Certificação B2",
+      "sublabel": "IELTS 5.5+ ou TOEFL 72+",
+      "x": 700,
+      "y": 380,
+      "parentId": "ingles",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "ip1", "text": "Definir qual prova (IELTS x TOEFL)", "done": false },
+        { "id": "ip2", "text": "Fazer 2 simulados completos", "done": false },
+        { "id": "ip3", "text": "Inscrever e realizar a prova", "done": false }
+      ]
+    },
+
+    {
+      "id": "trabalho",
+      "type": "rect",
+      "label": "Trabalho",
+      "sublabel": "estágio / júnior",
+      "note": "Primeiro emprego em tech. Foco em Java + Spring Boot. Remoto, se possível.",
+      "x": 60,
+      "y": 340,
+      "parentId": "self",
+      "childIds": ["trab_curriculo", "trab_portfolio", "trab_remoto", "trab_vaga"],
+      "collapsed": false
+    },
+    {
+      "id": "trab_curriculo",
+      "type": "rect",
+      "label": "Currículo forte",
+      "sublabel": "para estágio/júnior",
+      "note": "Conjunto de habilidades mínimas para ser chamado em processo seletivo.",
+      "x": -100,
+      "y": 460,
+      "parentId": "trabalho",
+      "childIds": ["trab_java", "trab_spring", "trab_sql", "trab_docker", "trab_patterns", "trab_git"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "trab_java",
+      "type": "checklist",
+      "label": "Java",
+      "sublabel": "base sólida",
+      "x": -280,
+      "y": 340,
+      "parentId": "trab_curriculo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "j1", "text": "OOP: herança, polimorfismo, encapsulamento", "done": false },
+        { "id": "j2", "text": "Collections (List, Map, Set)", "done": false },
+        { "id": "j3", "text": "Tratamento de exceções", "done": false },
+        { "id": "j4", "text": "Streams e lambdas (Java 8+)", "done": false },
+        { "id": "j5", "text": "Generics", "done": false },
+        { "id": "j6", "text": "Projeto prático só com Java puro", "done": false }
+      ]
+    },
+    {
+      "id": "trab_spring",
+      "type": "checklist",
+      "label": "Spring Boot",
+      "sublabel": "em estudo",
+      "x": -280,
+      "y": 420,
+      "parentId": "trab_curriculo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "sb1", "text": "Criar API REST completa (CRUD)", "done": false },
+        { "id": "sb2", "text": "Spring Data JPA + Hibernate", "done": false },
+        { "id": "sb3", "text": "Spring Security (autenticação básica / JWT)", "done": false },
+        { "id": "sb4", "text": "Testes com JUnit + Mockito", "done": false },
+        { "id": "sb5", "text": "Deploy no Railway ou Render", "done": false }
+      ]
+    },
+    {
+      "id": "trab_sql",
+      "type": "checklist",
+      "label": "SQL / Banco",
+      "sublabel": "relacional",
+      "x": -280,
+      "y": 500,
+      "parentId": "trab_curriculo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "sql1", "text": "SELECT, WHERE, JOIN, GROUP BY, ORDER BY", "done": false },
+        { "id": "sql2", "text": "Subqueries e CTEs", "done": false },
+        { "id": "sql3", "text": "Modelagem de banco (normalização)", "done": false },
+        { "id": "sql4", "text": "PostgreSQL na prática (projeto real)", "done": false },
+        { "id": "sql5", "text": "Conceitos de índice e performance", "done": false }
+      ]
+    },
+    {
+      "id": "trab_docker",
+      "type": "checklist",
+      "label": "Docker",
+      "sublabel": "containers",
+      "x": -280,
+      "y": 580,
+      "parentId": "trab_curriculo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "d1", "text": "Conceito de imagem vs container", "done": false },
+        { "id": "d2", "text": "Dockerfile para app Spring Boot", "done": false },
+        { "id": "d3", "text": "docker-compose com app + banco", "done": false },
+        { "id": "d4", "text": "Volumes e networks básicos", "done": false }
+      ]
+    },
+    {
+      "id": "trab_patterns",
+      "type": "checklist",
+      "label": "Patterns & Boas Práticas",
+      "sublabel": "design patterns",
+      "x": -280,
+      "y": 660,
+      "parentId": "trab_curriculo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "pat1", "text": "SOLID (os 5 princípios)", "done": false },
+        { "id": "pat2", "text": "Design Patterns: Factory, Singleton, Strategy, Observer", "done": false },
+        { "id": "pat3", "text": "Clean Code básico (nomes, funções, comentários)", "done": false },
+        { "id": "pat4", "text": "REST semântico (verbos HTTP, status codes)", "done": false }
+      ]
+    },
+    {
+      "id": "trab_git",
+      "type": "checklist",
+      "label": "Git & GitHub",
+      "sublabel": "controle de versão",
+      "x": -280,
+      "y": 740,
+      "parentId": "trab_curriculo",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "git1", "text": "Commits atômicos com mensagens claras", "done": false },
+        { "id": "git2", "text": "Branches, merge e rebase", "done": false },
+        { "id": "git3", "text": "Pull Requests com descrição", "done": false },
+        { "id": "git4", "text": "GitHub Actions básico (CI)", "done": false }
+      ]
+    },
+    {
+      "id": "trab_portfolio",
+      "type": "rect",
+      "label": "Portfólio GitHub",
+      "sublabel": "projetos reais",
+      "note": "Projetos que mostram competência técnica. Inclui o LumusCacd e outros.",
+      "x": 60,
+      "y": 520,
+      "parentId": "trabalho",
+      "childIds": ["port_readme", "port_projetos", "port_linkedin"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "port_readme",
+      "type": "checklist",
+      "label": "README & Perfil",
+      "sublabel": "apresentação",
+      "x": -60,
+      "y": 640,
+      "parentId": "trab_portfolio",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "rm1", "text": "README do perfil GitHub (apresentação pessoal)", "done": false },
+        { "id": "rm2", "text": "README detalhado em cada projeto", "done": false },
+        { "id": "rm3", "text": "Badges de tecnologia nos READMEs", "done": false }
+      ]
+    },
+    {
+      "id": "port_projetos",
+      "type": "checklist",
+      "label": "Projetos no GitHub",
+      "sublabel": "mínimo 3 sólidos",
+      "x": 60,
+      "y": 640,
+      "parentId": "trab_portfolio",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "pj1", "text": "LumusCacd — código público e documentado", "done": false },
+        { "id": "pj2", "text": "API REST Java/Spring Boot (CRUD completo)", "done": false },
+        { "id": "pj3", "text": "Projeto com Python (pode ser da faculdade)", "done": false },
+        { "id": "pj4", "text": "Projeto com Docker + banco integrado", "done": false }
+      ]
+    },
+    {
+      "id": "port_linkedin",
+      "type": "checklist",
+      "label": "LinkedIn",
+      "sublabel": "perfil ativo",
+      "x": 180,
+      "y": 640,
+      "parentId": "trab_portfolio",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "li1", "text": "Foto profissional", "done": false },
+        { "id": "li2", "text": "Headline clara (Dev Java | Spring Boot | Buscando estágio)", "done": false },
+        { "id": "li3", "text": "About bem escrito", "done": false },
+        { "id": "li4", "text": "Projetos linkados ao GitHub", "done": false },
+        { "id": "li5", "text": "3+ recomendações ou conexões da área", "done": false }
+      ]
+    },
+    {
+      "id": "trab_remoto",
+      "type": "decision",
+      "label": "Vaga remota?",
+      "sublabel": "condição para China",
+      "note": "Se for remota, permite trabalhar de qualquer lugar — essencial para ir à China sem abrir mão do emprego.",
+      "x": 220,
+      "y": 460,
+      "parentId": "trabalho",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "trab_vaga",
+      "type": "rect",
+      "label": "Conseguir vaga",
+      "sublabel": "estágio ou júnior",
+      "note": "Processo de candidatura.",
+      "x": 220,
+      "y": 360,
+      "parentId": "trabalho",
+      "childIds": ["vaga_candidaturas", "vaga_entrevista"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "vaga_candidaturas",
+      "type": "checklist",
+      "label": "Candidaturas",
+      "sublabel": "volume + foco",
+      "x": 360,
+      "y": 300,
+      "parentId": "trab_vaga",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "cand1", "text": "Cadastrar no LinkedIn, Gupy, Inhire, 99jobs", "done": false },
+        { "id": "cand2", "text": "Aplicar em 5+ vagas por semana", "done": false },
+        { "id": "cand3", "text": "Monitorar respostas e dar follow-up", "done": false }
+      ]
+    },
+    {
+      "id": "vaga_entrevista",
+      "type": "checklist",
+      "label": "Entrevistas",
+      "sublabel": "preparação técnica",
+      "x": 360,
+      "y": 380,
+      "parentId": "trab_vaga",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "ent1", "text": "Praticar LeetCode easy (10+ problemas)", "done": false },
+        { "id": "ent2", "text": "Estudar perguntas comportamentais (STAR)", "done": false },
+        { "id": "ent3", "text": "Simular entrevista técnica com alguém", "done": false },
+        { "id": "ent4", "text": "Conhecer bem os projetos do portfólio (explicar cada escolha)", "done": false }
+      ]
+    },
+
+    {
+      "id": "faculdade",
+      "type": "rect",
+      "label": "Faculdade",
+      "sublabel": "FATEC → Mackenzie?",
+      "note": "1º semestre FATEC. Prouni Mackenzie em andamento — se passar, muda grade e rumo.",
+      "x": -280,
+      "y": 60,
+      "parentId": "self",
+      "childIds": ["fac_decisao", "fac_materias", "fac_python"],
+      "collapsed": false
+    },
+    {
+      "id": "fac_decisao",
+      "type": "decision",
+      "label": "Passar no Prouni?",
+      "sublabel": "Mackenzie — CC",
+      "note": "Se aprovado, mudança de grade horária, currículo e possivelmente ritmo de estudos.",
+      "x": -420,
+      "y": 160,
+      "parentId": "faculdade",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "fac_materias",
+      "type": "rect",
+      "label": "Matérias extras",
+      "sublabel": "por conta própria",
+      "note": "Matérias importantes que a FATEC não cobre bem — estudar por fora.",
+      "x": -440,
+      "y": 60,
+      "parentId": "faculdade",
+      "childIds": ["fac_arq", "fac_so"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "fac_arq",
+      "type": "checklist",
+      "label": "Arquitetura de Computadores",
+      "sublabel": "autodidata",
+      "x": -600,
+      "y": 20,
+      "parentId": "fac_materias",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "arq1", "text": "Representação binária, hex e complemento de 2", "done": false },
+        { "id": "arq2", "text": "Portas lógicas e circuitos básicos", "done": false },
+        { "id": "arq3", "text": "Arquitetura Von Neumann (CPU, RAM, I/O)", "done": false },
+        { "id": "arq4", "text": "Pipeline e hierarquia de memória", "done": false },
+        { "id": "arq5", "text": "Livro/curso: Patterson & Hennessy (caps 1-3)", "done": false }
+      ]
+    },
+    {
+      "id": "fac_so",
+      "type": "checklist",
+      "label": "Sistemas Operacionais",
+      "sublabel": "autodidata",
+      "x": -600,
+      "y": 100,
+      "parentId": "fac_materias",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "so1", "text": "Processos e threads", "done": false },
+        { "id": "so2", "text": "Escalonamento de CPU", "done": false },
+        { "id": "so3", "text": "Gerência de memória (paginação, segmentação)", "done": false },
+        { "id": "so4", "text": "Sistemas de arquivos", "done": false },
+        { "id": "so5", "text": "Deadlocks e sincronização", "done": false },
+        { "id": "so6", "text": "Livro: Tanenbaum — Modern OS (caps 1-4)", "done": false }
+      ]
+    },
+    {
+      "id": "fac_python",
+      "type": "rect",
+      "label": "Python (faculdade)",
+      "sublabel": "aproveitar para currículo",
+      "note": "Matéria de Python da FATEC — aproveitar para portfólio e currículo.",
+      "x": -420,
+      "y": -40,
+      "parentId": "faculdade",
+      "childIds": ["fac_python_proj"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "fac_python_proj",
+      "type": "checklist",
+      "label": "Projeto Python",
+      "sublabel": "para portfólio",
+      "x": -560,
+      "y": -80,
+      "parentId": "fac_python",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "py1", "text": "Usar projeto da faculdade como base", "done": false },
+        { "id": "py2", "text": "Evoluir com algo real (script útil, automação, API)", "done": false },
+        { "id": "py3", "text": "Subir no GitHub com README", "done": false }
+      ]
+    },
+
+    {
+      "id": "sidep",
+      "type": "rect",
+      "label": "LumusCacd",
+      "sublabel": "side-project",
+      "note": "Plataforma para estudo do CACD. Pode gerar renda passiva e serve ao portfólio.",
+      "x": -200,
+      "y": -240,
+      "parentId": "self",
+      "childIds": ["sidep_produto", "sidep_tech", "sidep_monetizacao", "sidep_renda"],
+      "collapsed": false
+    },
+    {
+      "id": "sidep_produto",
+      "type": "rect",
+      "label": "Produto",
+      "sublabel": "o que entregar",
+      "note": "Definir e construir o core da plataforma.",
+      "x": -100,
+      "y": -360,
+      "parentId": "sidep",
+      "childIds": ["sidep_mvp", "sidep_features"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "sidep_mvp",
+      "type": "checklist",
+      "label": "MVP",
+      "sublabel": "versão mínima",
+      "x": 60,
+      "y": -420,
+      "parentId": "sidep_produto",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "mvp1", "text": "Definir público-alvo (quem é o candidato CACD típico)", "done": false },
+        { "id": "mvp2", "text": "Mapear funcionalidades essenciais do MVP", "done": false },
+        { "id": "mvp3", "text": "Lançar versão funcional acessível", "done": false }
+      ]
+    },
+    {
+      "id": "sidep_features",
+      "type": "checklist",
+      "label": "Features",
+      "sublabel": "próximas entregas",
+      "x": 60,
+      "y": -340,
+      "parentId": "sidep_produto",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "feat1", "text": "Questões comentadas por área", "done": false },
+        { "id": "feat2", "text": "Simulados cronometrados", "done": false },
+        { "id": "feat3", "text": "Dashboard de progresso do usuário", "done": false },
+        { "id": "feat4", "text": "Redações com feedback", "done": false }
+      ]
+    },
+    {
+      "id": "sidep_tech",
+      "type": "rect",
+      "label": "Tech",
+      "sublabel": "stack do projeto",
+      "note": "Aproveitar para praticar Spring Boot e outras tecnologias do currículo.",
+      "x": -200,
+      "y": -380,
+      "parentId": "sidep",
+      "childIds": ["sidep_tech_items"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "sidep_tech_items",
+      "type": "checklist",
+      "label": "Stack & infra",
+      "x": -300,
+      "y": -460,
+      "parentId": "sidep_tech",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "tech1", "text": "Backend: Spring Boot + PostgreSQL", "done": false },
+        { "id": "tech2", "text": "Frontend: definir (React? Thymeleaf?)", "done": false },
+        { "id": "tech3", "text": "Deploy: Railway ou Fly.io", "done": false },
+        { "id": "tech4", "text": "CI/CD com GitHub Actions", "done": false },
+        { "id": "tech5", "text": "Monitoramento básico (logs, uptime)", "done": false }
+      ]
+    },
+    {
+      "id": "sidep_monetizacao",
+      "type": "rect",
+      "label": "Monetização",
+      "sublabel": "modelo de negócio",
+      "x": -340,
+      "y": -280,
+      "parentId": "sidep",
+      "childIds": ["sidep_mon_items"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "sidep_mon_items",
+      "type": "checklist",
+      "label": "Modelo & distribuição",
+      "x": -460,
+      "y": -340,
+      "parentId": "sidep_monetizacao",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "mon1", "text": "Definir modelo (freemium? assinatura?)", "done": false },
+        { "id": "mon2", "text": "Testar preço com primeiros usuários", "done": false },
+        { "id": "mon3", "text": "Integrar pagamento (Stripe ou Mercado Pago)", "done": false },
+        { "id": "mon4", "text": "Divulgação: grupos CACD no Telegram/Reddit", "done": false }
+      ]
+    },
+    {
+      "id": "sidep_renda",
+      "type": "possibility",
+      "label": "Renda passiva",
+      "sublabel": "se der certo",
+      "note": "Se a plataforma crescer, gera renda que financia a viagem à China.",
+      "x": -80,
+      "y": -240,
+      "parentId": "sidep",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true
+    },
+
+    {
+      "id": "saude",
+      "type": "rect",
+      "label": "Saúde",
+      "sublabel": "corpo + rotina",
+      "note": "Exercício físico e alimentação organizada. Base para sustentar tudo o mais.",
+      "x": -320,
+      "y": -80,
+      "parentId": "self",
+      "childIds": ["saude_exercicio", "saude_alimentacao"],
+      "collapsed": false
+    },
+    {
+      "id": "saude_exercicio",
+      "type": "rect",
+      "label": "Exercício físico",
+      "sublabel": "rotina semanal",
+      "x": -480,
+      "y": -160,
+      "parentId": "saude",
+      "childIds": ["saude_ex_rotina"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "saude_ex_rotina",
+      "type": "checklist",
+      "label": "Rotina de treino",
+      "sublabel": "3-4x por semana",
+      "x": -640,
+      "y": -200,
+      "parentId": "saude_exercicio",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "ex1", "text": "Definir modalidade (academia, corrida, calistenia...)", "done": false },
+        { "id": "ex2", "text": "Montar planilha semanal de treino", "done": false },
+        { "id": "ex3", "text": "3x por semana por 4 semanas seguidas", "done": false },
+        { "id": "ex4", "text": "Manter por 3 meses (hábito consolidado)", "done": false }
+      ]
+    },
+    {
+      "id": "saude_alimentacao",
+      "type": "rect",
+      "label": "Alimentação",
+      "sublabel": "organizar em casa",
+      "x": -480,
+      "y": -60,
+      "parentId": "saude",
+      "childIds": ["saude_al_rotina"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "saude_al_rotina",
+      "type": "checklist",
+      "label": "Organização alimentar",
+      "x": -640,
+      "y": -60,
+      "parentId": "saude_alimentacao",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "al1", "text": "Definir refeições da semana (domingo)", "done": false },
+        { "id": "al2", "text": "Fazer lista de compras semanal", "done": false },
+        { "id": "al3", "text": "Meal prep básico (almoço da semana)", "done": false },
+        { "id": "al4", "text": "Reduzir pedidos por app (meta: máx 2x/semana)", "done": false }
+      ]
+    },
+
+    {
+      "id": "piano",
+      "type": "rect",
+      "label": "Piano",
+      "sublabel": "Chopin + Brahms",
+      "note": "Tem aula. Objetivo: Balada nº1 Chopin. Brahms nos dias de estudo.",
+      "x": -160,
+      "y": -340,
+      "parentId": "self",
+      "childIds": ["piano_balada", "piano_brahms"],
+      "collapsed": false
+    },
+    {
+      "id": "piano_balada",
+      "type": "rect",
+      "label": "Balada nº1 — Chopin",
+      "sublabel": "objetivo principal",
+      "note": "Op. 23 em Sol menor. Peça longa e tecnicamente exigente.",
+      "x": -60,
+      "y": -460,
+      "parentId": "piano",
+      "childIds": ["piano_bal_secoes", "piano_bal_tecnica", "piano_bal_performance"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "piano_bal_secoes",
+      "type": "checklist",
+      "label": "Seções da peça",
+      "sublabel": "dividir e conquistar",
+      "x": 100,
+      "y": -520,
+      "parentId": "piano_balada",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "bal1", "text": "Introdução (comp. 1-7): mãos separadas", "done": false },
+        { "id": "bal2", "text": "Introdução: mãos juntas, tempo lento", "done": false },
+        { "id": "bal3", "text": "Tema A (comp. 8-36): mãos separadas", "done": false },
+        { "id": "bal4", "text": "Tema A: mãos juntas, dinâmica pianissimo", "done": false },
+        { "id": "bal5", "text": "Tema B / segundo tema: mãos separadas", "done": false },
+        { "id": "bal6", "text": "Tema B: mãos juntas", "done": false },
+        { "id": "bal7", "text": "Desenvolvimento: trabalhar por fragmentos", "done": false },
+        { "id": "bal8", "text": "Coda (final): mãos separadas", "done": false },
+        { "id": "bal9", "text": "Coda: mãos juntas, construir velocidade gradualmente", "done": false }
+      ]
+    },
+    {
+      "id": "piano_bal_tecnica",
+      "type": "checklist",
+      "label": "Técnica específica",
+      "sublabel": "desafios da peça",
+      "x": 100,
+      "y": -420,
+      "parentId": "piano_balada",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "tec1", "text": "Legato na mão direita (fraseado cantabile)", "done": false },
+        { "id": "tec2", "text": "Baixos de valsa na mão esquerda (1-2-3)", "done": false },
+        { "id": "tec3", "text": "Oitavas em velocidade (coda)", "done": false },
+        { "id": "tec4", "text": "Pedal: quando pressionar e soltar", "done": false },
+        { "id": "tec5", "text": "Controle de dinâmica (pp a ff)", "done": false }
+      ]
+    },
+    {
+      "id": "piano_bal_performance",
+      "type": "checklist",
+      "label": "Performance",
+      "sublabel": "peça inteira de cor",
+      "x": 100,
+      "y": -320,
+      "parentId": "piano_balada",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "perf1", "text": "Tocar peça inteira com partitura, tempo lento", "done": false },
+        { "id": "perf2", "text": "Tocar peça inteira de cor, tempo lento", "done": false },
+        { "id": "perf3", "text": "Gravar e ouvir — identificar problemas", "done": false },
+        { "id": "perf4", "text": "Tocar do início ao fim sem parar", "done": false }
+      ]
+    },
+    {
+      "id": "piano_brahms",
+      "type": "rect",
+      "label": "Estudos — Brahms",
+      "sublabel": "dias de estudo",
+      "note": "Aplicar os estudos de Brahms nos dias em que há sessão de estudo geral.",
+      "x": -160,
+      "y": -480,
+      "parentId": "piano",
+      "childIds": ["piano_brahms_itens"],
+      "collapsed": false,
+      "isInner": true
+    },
+    {
+      "id": "piano_brahms_itens",
+      "type": "checklist",
+      "label": "Prática Brahms",
+      "x": -260,
+      "y": -560,
+      "parentId": "piano_brahms",
+      "childIds": [],
+      "collapsed": false,
+      "isInner": true,
+      "checkItems": [
+        { "id": "br1", "text": "Definir quais estudos (Op. 118? Intermezzi?)", "done": false },
+        { "id": "br2", "text": "Trabalhar 1 estudo por mês", "done": false },
+        { "id": "br3", "text": "Aplicar nas sessões de estudo geral (foco + concentração)", "done": false }
+      ]
+    }
+  ],
+
+  "connections": [
+    { "id": "c-self-china",    "fromId": "self",           "toId": "china",              "style": "solid" },
+    { "id": "c-self-idio",     "fromId": "self",           "toId": "idiomas",            "style": "solid" },
+    { "id": "c-self-trab",     "fromId": "self",           "toId": "trabalho",           "style": "solid" },
+    { "id": "c-self-fac",      "fromId": "self",           "toId": "faculdade",          "style": "solid" },
+    { "id": "c-self-sidep",    "fromId": "self",           "toId": "sidep",              "style": "dashed" },
+    { "id": "c-self-saude",    "fromId": "self",           "toId": "saude",              "style": "solid" },
+    { "id": "c-self-piano",    "fromId": "self",           "toId": "piano",              "style": "solid" },
+
+    { "id": "c-china-est",     "fromId": "china",          "toId": "china_estudo",       "style": "solid" },
+    { "id": "c-china-via",     "fromId": "china",          "toId": "china_viagem",       "style": "dashed" },
+    { "id": "c-china-mor",     "fromId": "china",          "toId": "china_moradia",      "style": "dashed" },
+    { "id": "c-est-hsk",       "fromId": "china_estudo",   "toId": "china_estudo_hsk",   "style": "solid" },
+    { "id": "c-est-ing",       "fromId": "china_estudo",   "toId": "china_estudo_ingles","style": "solid" },
+    { "id": "c-est-carta",     "fromId": "china_estudo",   "toId": "china_estudo_carta", "style": "solid" },
+    { "id": "c-est-bolsa",     "fromId": "china_estudo",   "toId": "china_estudo_bolsa", "style": "dashed" },
+    { "id": "c-via-prog",      "fromId": "china_viagem",   "toId": "china_viagem_programa","style": "dashed" },
+    { "id": "c-via-rem",       "fromId": "china_viagem",   "toId": "china_viagem_remoto","style": "solid" },
+
+    { "id": "c-idio-hsk",      "fromId": "idiomas",        "toId": "hsk",                "style": "solid" },
+    { "id": "c-idio-ing",      "fromId": "idiomas",        "toId": "ingles",             "style": "solid" },
+    { "id": "c-hsk-hsk1",      "fromId": "hsk",            "toId": "hsk1",               "style": "solid" },
+    { "id": "c-hsk-hsk2",      "fromId": "hsk",            "toId": "hsk2",               "style": "solid" },
+    { "id": "c-hsk-hsk3",      "fromId": "hsk",            "toId": "hsk3",               "style": "solid" },
+    { "id": "c-hsk-hsk4",      "fromId": "hsk",            "toId": "hsk4",               "style": "solid" },
+    { "id": "c-hsk1-p",        "fromId": "hsk1",           "toId": "hsk1_pinyin",        "style": "solid" },
+    { "id": "c-hsk1-t",        "fromId": "hsk1",           "toId": "hsk1_tons",          "style": "solid" },
+    { "id": "c-hsk1-i",        "fromId": "hsk1",           "toId": "hsk1_ideogramas",    "style": "solid" },
+    { "id": "c-hsk1-o",        "fromId": "hsk1",           "toId": "hsk1_oral",          "style": "solid" },
+    { "id": "c-hsk1-pr",       "fromId": "hsk1",           "toId": "hsk1_prova",         "style": "solid" },
+    { "id": "c-hsk2-v",        "fromId": "hsk2",           "toId": "hsk2_vocab",         "style": "solid" },
+    { "id": "c-hsk2-g",        "fromId": "hsk2",           "toId": "hsk2_gramatica",     "style": "solid" },
+    { "id": "c-hsk2-l",        "fromId": "hsk2",           "toId": "hsk2_leitura",       "style": "solid" },
+    { "id": "c-hsk2-o",        "fromId": "hsk2",           "toId": "hsk2_oral",          "style": "solid" },
+    { "id": "c-hsk2-pr",       "fromId": "hsk2",           "toId": "hsk2_prova",         "style": "solid" },
+    { "id": "c-hsk3-v",        "fromId": "hsk3",           "toId": "hsk3_vocab",         "style": "solid" },
+    { "id": "c-hsk3-g",        "fromId": "hsk3",           "toId": "hsk3_gramatica",     "style": "solid" },
+    { "id": "c-hsk3-e",        "fromId": "hsk3",           "toId": "hsk3_escrita",       "style": "solid" },
+    { "id": "c-hsk3-o",        "fromId": "hsk3",           "toId": "hsk3_oral",          "style": "solid" },
+    { "id": "c-hsk3-pr",       "fromId": "hsk3",           "toId": "hsk3_prova",         "style": "solid" },
+    { "id": "c-hsk4-v",        "fromId": "hsk4",           "toId": "hsk4_vocab",         "style": "solid" },
+    { "id": "c-hsk4-g",        "fromId": "hsk4",           "toId": "hsk4_gramatica",     "style": "solid" },
+    { "id": "c-hsk4-e",        "fromId": "hsk4",           "toId": "hsk4_escrita",       "style": "solid" },
+    { "id": "c-hsk4-o",        "fromId": "hsk4",           "toId": "hsk4_oral",          "style": "solid" },
+    { "id": "c-hsk4-pr",       "fromId": "hsk4",           "toId": "hsk4_prova",         "style": "solid" },
+    { "id": "c-ing-v",         "fromId": "ingles",         "toId": "ing_vocab",          "style": "solid" },
+    { "id": "c-ing-l",         "fromId": "ingles",         "toId": "ing_listening",      "style": "solid" },
+    { "id": "c-ing-w",         "fromId": "ingles",         "toId": "ing_writing",        "style": "solid" },
+    { "id": "c-ing-s",         "fromId": "ingles",         "toId": "ing_speaking",       "style": "solid" },
+    { "id": "c-ing-pr",        "fromId": "ingles",         "toId": "ing_prova",          "style": "solid" },
+
+    { "id": "c-trab-cur",      "fromId": "trabalho",       "toId": "trab_curriculo",     "style": "solid" },
+    { "id": "c-trab-port",     "fromId": "trabalho",       "toId": "trab_portfolio",     "style": "solid" },
+    { "id": "c-trab-rem",      "fromId": "trabalho",       "toId": "trab_remoto",        "style": "solid" },
+    { "id": "c-trab-vaga",     "fromId": "trabalho",       "toId": "trab_vaga",          "style": "solid" },
+    { "id": "c-cur-java",      "fromId": "trab_curriculo", "toId": "trab_java",          "style": "solid" },
+    { "id": "c-cur-spring",    "fromId": "trab_curriculo", "toId": "trab_spring",        "style": "solid" },
+    { "id": "c-cur-sql",       "fromId": "trab_curriculo", "toId": "trab_sql",           "style": "solid" },
+    { "id": "c-cur-docker",    "fromId": "trab_curriculo", "toId": "trab_docker",        "style": "solid" },
+    { "id": "c-cur-pat",       "fromId": "trab_curriculo", "toId": "trab_patterns",      "style": "solid" },
+    { "id": "c-cur-git",       "fromId": "trab_curriculo", "toId": "trab_git",           "style": "solid" },
+    { "id": "c-port-rm",       "fromId": "trab_portfolio", "toId": "port_readme",        "style": "solid" },
+    { "id": "c-port-pj",       "fromId": "trab_portfolio", "toId": "port_projetos",      "style": "solid" },
+    { "id": "c-port-li",       "fromId": "trab_portfolio", "toId": "port_linkedin",      "style": "solid" },
+    { "id": "c-vaga-cand",     "fromId": "trab_vaga",      "toId": "vaga_candidaturas",  "style": "solid" },
+    { "id": "c-vaga-ent",      "fromId": "trab_vaga",      "toId": "vaga_entrevista",    "style": "solid" },
+
+    { "id": "c-fac-dec",       "fromId": "faculdade",      "toId": "fac_decisao",        "style": "solid" },
+    { "id": "c-fac-mat",       "fromId": "faculdade",      "toId": "fac_materias",       "style": "solid" },
+    { "id": "c-fac-py",        "fromId": "faculdade",      "toId": "fac_python",         "style": "solid" },
+    { "id": "c-mat-arq",       "fromId": "fac_materias",   "toId": "fac_arq",            "style": "solid" },
+    { "id": "c-mat-so",        "fromId": "fac_materias",   "toId": "fac_so",             "style": "solid" },
+    { "id": "c-py-proj",       "fromId": "fac_python",     "toId": "fac_python_proj",    "style": "solid" },
+
+    { "id": "c-sidep-prod",    "fromId": "sidep",          "toId": "sidep_produto",      "style": "solid" },
+    { "id": "c-sidep-tech",    "fromId": "sidep",          "toId": "sidep_tech",         "style": "solid" },
+    { "id": "c-sidep-mon",     "fromId": "sidep",          "toId": "sidep_monetizacao",  "style": "solid" },
+    { "id": "c-sidep-renda",   "fromId": "sidep",          "toId": "sidep_renda",        "style": "dashed" },
+    { "id": "c-prod-mvp",      "fromId": "sidep_produto",  "toId": "sidep_mvp",          "style": "solid" },
+    { "id": "c-prod-feat",     "fromId": "sidep_produto",  "toId": "sidep_features",     "style": "solid" },
+    { "id": "c-tech-items",    "fromId": "sidep_tech",     "toId": "sidep_tech_items",   "style": "solid" },
+    { "id": "c-mon-items",     "fromId": "sidep_monetizacao","toId": "sidep_mon_items",  "style": "solid" },
+
+    { "id": "c-saude-ex",      "fromId": "saude",          "toId": "saude_exercicio",    "style": "solid" },
+    { "id": "c-saude-al",      "fromId": "saude",          "toId": "saude_alimentacao",  "style": "solid" },
+    { "id": "c-ex-rot",        "fromId": "saude_exercicio","toId": "saude_ex_rotina",    "style": "solid" },
+    { "id": "c-al-rot",        "fromId": "saude_alimentacao","toId": "saude_al_rotina",  "style": "solid" },
+
+    { "id": "c-piano-bal",     "fromId": "piano",          "toId": "piano_balada",       "style": "solid" },
+    { "id": "c-piano-br",      "fromId": "piano",          "toId": "piano_brahms",       "style": "solid" },
+    { "id": "c-bal-sec",       "fromId": "piano_balada",   "toId": "piano_bal_secoes",   "style": "solid" },
+    { "id": "c-bal-tec",       "fromId": "piano_balada",   "toId": "piano_bal_tecnica",  "style": "solid" },
+    { "id": "c-bal-perf",      "fromId": "piano_balada",   "toId": "piano_bal_performance","style": "solid" },
+    { "id": "c-br-items",      "fromId": "piano_brahms",   "toId": "piano_brahms_itens", "style": "solid" },
+
+    { "id": "cx-hsk-china",    "fromId": "hsk",            "toId": "china_estudo_hsk",   "style": "dotted" },
+    { "id": "cx-ing-china",    "fromId": "ingles",         "toId": "china_estudo_ingles","style": "dotted" },
+    { "id": "cx-sidep-china",  "fromId": "sidep_renda",    "toId": "china_moradia",      "style": "dotted" },
+    { "id": "cx-port-lumuscacd","fromId": "sidep",         "toId": "port_projetos",      "style": "dotted" },
+    { "id": "cx-fac-py-port",  "fromId": "fac_python_proj","toId": "port_projetos",      "style": "dotted" },
+    { "id": "cx-rem-china",    "fromId": "china_viagem_remoto","toId": "trab_remoto",    "style": "dotted" }
+  ]
+}
